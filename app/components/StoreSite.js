@@ -1,5 +1,9 @@
+import { Lora } from "next/font/google";
 import "./store.css";
 import Effects from "./Effects";
+
+// Police à empattements, utilisée par le thème « wine » (bordeaux et or)
+const serif = Lora({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-serif" });
 
 const DEFAULT_WA = "2250170079695";
 const EXT = { target: "_blank", rel: "noopener noreferrer" };
@@ -24,7 +28,7 @@ export default function StoreSite({ site }) {
   const numbers = days ? Array.from({ length: days.count }, (_, i) => i + 1) : [];
 
   return (
-    <div className="ss" data-theme={site.theme} style={{ "--cr": site.coverRatio || "4 / 5" }}>
+    <div className={`ss ${serif.variable}`} data-theme={site.theme} style={{ "--cr": site.coverRatio || "4 / 5" }}>
       <Effects />
 
       <header className="ss-head">
@@ -67,7 +71,7 @@ export default function StoreSite({ site }) {
             <p className="ss-sub" data-reveal style={{ "--d": "0.08s" }}>
               {site.productsText || "Choisis le produit qui correspond à ton besoin."}
             </p>
-            <div className="ss-grid">
+            <div className="ss-grid" data-n={products.length}>
               {products.map((p, i) => {
                 const badge = p.badge || (p.price === "Gratuit" ? "Gratuit" : "");
                 return (
