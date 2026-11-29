@@ -2,8 +2,8 @@ import StoreSite from "../components/StoreSite";
 import { glow } from "../../data/sites/glow";
 
 export const metadata = {
-  title: "Glow Naturel – 50 recettes naturelles pour prendre soin de toi",
-  description: "Un guide de 50 recettes simples de beauté et de bien-être au naturel : masques, gommages, boissons et eaux infusées.",
+  title: "Glow Naturel – Glow en 30 jours : routine peau, cheveux et sommeil",
+  description: "Un mini-guide gratuit et un programme complet de 30 jours pour une routine simple : peau, cheveux et sommeil. PDF lisible sur téléphone.",
 };
 
 export default function Page() {
