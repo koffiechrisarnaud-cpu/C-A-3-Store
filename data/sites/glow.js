@@ -3,7 +3,7 @@
 export const glow = {
   slug: "glow",
   name: "Glow Naturel",
-  theme: "white", // orange, white, indigo ou wine (bordeaux et or)
+  theme: "wine", // orange, white, indigo ou wine (bordeaux et or)
   coverRatio: "1 / 1", // forme des couvertures : carrées
   whatsappText: "Bonjour, je souhaite avoir plus d’informations sur Glow en 30 jours.",
 
@@ -40,15 +40,6 @@ export const glow = {
       cover: "/covers/glow-30-jours.jpg",
       badge: "Programme complet",
       featured: true, // le produit mis en avant dans l’accueil
-    },
-    {
-      id: "glow-50-recettes",
-      title: "Glow Naturel : 50 recettes naturelles",
-      description: "Un guide de 50 recettes simples pour prendre soin de toi au naturel.",
-      price: "3 500 FCFA",
-      url: "https://pusgfhxt.mychariow.com",
-      cover: "",
-      badge: "",
     },
   ],
 
