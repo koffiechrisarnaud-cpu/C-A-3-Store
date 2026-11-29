@@ -24,7 +24,7 @@ export default function StoreSite({ site }) {
   const numbers = days ? Array.from({ length: days.count }, (_, i) => i + 1) : [];
 
   return (
-    <div className="ss" data-theme={site.theme}>
+    <div className="ss" data-theme={site.theme} style={{ "--cr": site.coverRatio || "4 / 5" }}>
       <Effects />
 
       <header className="ss-head">
