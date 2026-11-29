@@ -13,7 +13,7 @@ export const glow = {
     title: "Glow en 30 jours",
     lead: "Une routine simple pour ta peau, tes cheveux et ton sommeil : un petit geste par jour, pendant 30 jours.",
     cta: "Acheter le guide",
-    note: "PDF lisible sur téléphone · Téléchargement immédiat",
+    note: "2 900 FCFA · PDF lisible sur téléphone · Téléchargement immédiat",
   },
 
   productsTitle: "Tous les produits",
@@ -35,7 +35,7 @@ export const glow = {
       id: "glow-en-30-jours",
       title: "Glow en 30 jours",
       description: "Le programme complet : une routine pour ta peau, tes cheveux et ton sommeil, avec un petit geste par jour.",
-      price: "", // ← écris le prix ici, par exemple "9 000 FCFA"
+      price: "2 900 FCFA",
       url: "https://pusgfhxt.mychariow.com/prd_po32pasp",
       cover: "/covers/glow-30-jours.jpg",
       badge: "Programme complet",
